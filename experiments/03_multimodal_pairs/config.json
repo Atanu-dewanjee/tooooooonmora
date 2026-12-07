@@ -1,0 +1,24 @@
+{
+  "stage": 5,
+  "top_text": [
+    "me5_base",
+    "xlmr_base",
+    "xlmr_large"
+  ],
+  "top_image": [
+    "clip_l14",
+    "clip_b16",
+    "clip_b32"
+  ],
+  "C_grid": [
+    0.01,
+    0.1,
+    1.0
+  ],
+  "cv_seeds": [
+    42,
+    43,
+    44
+  ],
+  "created": "2026-12-06 03:48:54"
+}

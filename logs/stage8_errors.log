@@ -1,0 +1,8 @@
+
+===== Stage 8: errors =====
+        task  ocr_related  cross_modal  linguistic  visual  contextual_cultural  total_errors
+      humour            1            5           9      10                   38            63
+motivational            1            4           2       9                   15            31
+   offensive            1            4          10      21                   24            60
+     overall            2           12          16      31                   49           110
+     sarcasm            3           12          13      24                   61           113

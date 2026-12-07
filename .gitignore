@@ -1,0 +1,7 @@
+# Downloaded model weights and cached embeddings (~11 GB, re-downloadable via scripts/download_models.py)
+cache/
+
+# Python / test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/

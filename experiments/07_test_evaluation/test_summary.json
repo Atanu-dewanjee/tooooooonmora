@@ -1,0 +1,122 @@
+{
+  "final_model": {
+    "text_encoder": "xlmr_base",
+    "image_encoder": "clip_l14",
+    "fusion": "concat_lr",
+    "fusion_hyperparameters_per_task": {
+      "humour": {
+        "C": 0.01
+      },
+      "motivational": {
+        "C": 0.01
+      },
+      "offensive": {
+        "C": 0.01
+      },
+      "overall": {
+        "C": 0.01
+      },
+      "sarcasm": {
+        "C": 0.01
+      }
+    },
+    "classifier": "logreg",
+    "classifier_hyperparameters_per_task": {
+      "humour": {
+        "C": 0.01
+      },
+      "sarcasm": {
+        "C": 0.01
+      },
+      "offensive": {
+        "C": 0.01
+      },
+      "motivational": {
+        "C": 0.01
+      },
+      "overall": {
+        "C": 0.01
+      }
+    },
+    "selection_cv_f1": 0.4799,
+    "selection_cv_f1_std": 0.015,
+    "status": "selected on dev only - NOT yet evaluated on the test split (Stage 8)"
+  },
+  "n_test": 255,
+  "n_train_final_model": 1023,
+  "mean_macro_f1": 0.4741544514174215,
+  "mean_accuracy": 0.7043137254901961,
+  "per_task": [
+    {
+      "model": "final_model",
+      "task": "humour",
+      "accuracy": 0.7529411764705882,
+      "precision": 0.5928978428978429,
+      "recall": 0.6262671574265777,
+      "f1": 0.6069621443735413,
+      "f1_ci_low": 0.5273608828512951,
+      "f1_ci_high": 0.6836404835626175,
+      "accuracy_ci_low": 0.7019607843137254,
+      "accuracy_ci_high": 0.807843137254902,
+      "n_test": 255,
+      "majority_class_share": 0.7411764705882353
+    },
+    {
+      "model": "final_model",
+      "task": "sarcasm",
+      "accuracy": 0.5568627450980392,
+      "precision": 0.46328725038402463,
+      "recall": 0.46167546857202035,
+      "f1": 0.461747913921827,
+      "f1_ci_low": 0.40112704017668166,
+      "f1_ci_high": 0.5196942965408136,
+      "accuracy_ci_low": 0.4980392156862745,
+      "accuracy_ci_high": 0.615686274509804,
+      "n_test": 255,
+      "majority_class_share": 0.45098039215686275
+    },
+    {
+      "model": "final_model",
+      "task": "offensive",
+      "accuracy": 0.7647058823529411,
+      "precision": 0.5461616635397123,
+      "recall": 0.5018129842774391,
+      "f1": 0.5178118326843362,
+      "f1_ci_low": 0.3743426837245238,
+      "f1_ci_high": 0.6202980544359854,
+      "accuracy_ci_low": 0.7058823529411765,
+      "accuracy_ci_high": 0.8156862745098039,
+      "n_test": 255,
+      "majority_class_share": 0.8274509803921568
+    },
+    {
+      "model": "final_model",
+      "task": "motivational",
+      "accuracy": 0.8784313725490196,
+      "precision": 0.5269351464435146,
+      "recall": 0.5229705619982159,
+      "f1": 0.5245112781954887,
+      "f1_ci_low": 0.4631578947368421,
+      "f1_ci_high": 0.6065939089194903,
+      "accuracy_ci_low": 0.8391176470588235,
+      "accuracy_ci_high": 0.9137254901960784,
+      "n_test": 255,
+      "majority_class_share": 0.9254901960784314
+    },
+    {
+      "model": "final_model",
+      "task": "overall",
+      "accuracy": 0.5686274509803921,
+      "precision": 0.25416666666666665,
+      "recall": 0.2706965697784255,
+      "f1": 0.2597390879119146,
+      "f1_ci_low": 0.21852452446757775,
+      "f1_ci_high": 0.30230684161676397,
+      "accuracy_ci_low": 0.5058823529411764,
+      "accuracy_ci_high": 0.6313725490196078,
+      "n_test": 255,
+      "majority_class_share": 0.7019607843137254
+    }
+  ],
+  "note": "Single evaluation on the untouched test split. CV results (Stages 3-7) are reported separately."
+}

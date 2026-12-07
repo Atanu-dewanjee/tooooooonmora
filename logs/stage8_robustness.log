@@ -1,0 +1,83 @@
+
+===== Stage 8: robustness =====
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 3903.69it/s]
+[transformers] [1mXLMRobertaModel LOAD REPORT[0m from: FacebookAI/xlm-roberta-base
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (664 > 512). Running this sequence through the model will result in indexing errors
+  [robust] text xlmr_base transliteration s1: (255, 768)
+  [robust] text xlmr_base transliteration s2: (255, 768)
+  [robust] text xlmr_base transliteration s3: (255, 768)
+  [robust] text xlmr_base romanized_noise s1: (255, 768)
+  [robust] text xlmr_base romanized_noise s2: (255, 768)
+  [robust] text xlmr_base romanized_noise s3: (255, 768)
+  [robust] text xlmr_base bangla_spelling s1: (255, 768)
+  [robust] text xlmr_base bangla_spelling s2: (255, 768)
+  [robust] text xlmr_base bangla_spelling s3: (255, 768)
+  [robust] text xlmr_base code_mixing s1: (255, 768)
+  [robust] text xlmr_base code_mixing s2: (255, 768)
+  [robust] text xlmr_base code_mixing s3: (255, 768)
+  [robust] text xlmr_base emoji s1: (255, 768)
+  [robust] text xlmr_base emoji s2: (255, 768)
+  [robust] text xlmr_base emoji s3: (255, 768)
+Loading weights:   0%|          | 0/392 [00:00<?, ?it/s]Loading weights:  89%|████████▉ | 350/392 [00:00<00:00, 3497.64it/s]Loading weights: 100%|██████████| 392/392 [00:00<00:00, 3637.73it/s]
+[transformers] [1mCLIPVisionModelWithProjection LOAD REPORT[0m from: openai/clip-vit-large-patch14
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_projection.weight                                       | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+  [robust] image clip_l14 blur s1: (255, 768)
+  [robust] image clip_l14 blur s2: (255, 768)
+  [robust] image clip_l14 blur s3: (255, 768)
+  [robust] image clip_l14 crop s1: (255, 768)
+  [robust] image clip_l14 crop s2: (255, 768)
+  [robust] image clip_l14 crop s3: (255, 768)
+  [robust] image clip_l14 downsample s1: (255, 768)
+  [robust] image clip_l14 downsample s2: (255, 768)
+  [robust] image clip_l14 downsample s3: (255, 768)
+  [robust] image clip_l14 jpeg s1: (255, 768)
+  [robust] image clip_l14 jpeg s2: (255, 768)
+  [robust] image clip_l14 jpeg s3: (255, 768)
+  [robust] image clip_l14 text_occlusion s1: (255, 768)
+  [robust] image clip_l14 text_occlusion s2: (255, 768)
+  [robust] image clip_l14 text_occlusion s3: (255, 768)
+  [robust] image clip_l14 visual_occlusion s1: (255, 768)
+  [robust] image clip_l14 visual_occlusion s2: (255, 768)
+  [robust] image clip_l14 visual_occlusion s3: (255, 768)
+                              f1  abs_drop_f1  flip_rate
+condition                                               
+1_orig_text+orig_image  0.474154     0.000000   0.000000
+2_pert_text+orig_image  0.449703     0.024451   0.126902
+3_orig_text+pert_image  0.403472     0.070682   0.240784
+4_pert_text+pert_image  0.386758     0.087397   0.280758

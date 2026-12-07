@@ -1,0 +1,175 @@
+{
+  "stage": 5,
+  "best_pair": "xlmr_base + clip_l14",
+  "text_encoder": "xlmr_base",
+  "image_encoder": "clip_l14",
+  "n_pairs": 9,
+  "fusion_used_for_all_pairs": "concat_lr",
+  "selected_hyperparameters": {
+    "me5_base + clip_b16": {
+      "humour": {
+        "C": 0.01
+      },
+      "motivational": {
+        "C": 0.01
+      },
+      "offensive": {
+        "C": 0.1
+      },
+      "overall": {
+        "C": 0.01
+      },
+      "sarcasm": {
+        "C": 0.01
+      }
+    },
+    "me5_base + clip_b32": {
+      "humour": {
+        "C": 0.01
+      },
+      "motivational": {
+        "C": 0.01
+      },
+      "offensive": {
+        "C": 0.1
+      },
+      "overall": {
+        "C": 0.01
+      },
+      "sarcasm": {
+        "C": 0.01
+      }
+    },
+    "me5_base + clip_l14": {
+      "humour": {
+        "C": 0.01
+      },
+      "motivational": {
+        "C": 0.01
+      },
+      "offensive": {
+        "C": 0.01
+      },
+      "overall": {
+        "C": 0.01
+      },
+      "sarcasm": {
+        "C": 0.01
+      }
+    },
+    "xlmr_base + clip_b16": {
+      "humour": {
+        "C": 0.01
+      },
+      "motivational": {
+        "C": 0.01
+      },
+      "offensive": {
+        "C": 0.01
+      },
+      "overall": {
+        "C": 0.1
+      },
+      "sarcasm": {
+        "C": 0.01
+      }
+    },
+    "xlmr_base + clip_b32": {
+      "humour": {
+        "C": 0.01
+      },
+      "motivational": {
+        "C": 0.01
+      },
+      "offensive": {
+        "C": 0.01
+      },
+      "overall": {
+        "C": 0.1
+      },
+      "sarcasm": {
+        "C": 0.01
+      }
+    },
+    "xlmr_base + clip_l14": {
+      "humour": {
+        "C": 0.01
+      },
+      "motivational": {
+        "C": 0.01
+      },
+      "offensive": {
+        "C": 0.01
+      },
+      "overall": {
+        "C": 0.01
+      },
+      "sarcasm": {
+        "C": 0.01
+      }
+    },
+    "xlmr_large + clip_b16": {
+      "humour": {
+        "C": 0.01
+      },
+      "motivational": {
+        "C": 0.01
+      },
+      "offensive": {
+        "C": 0.01
+      },
+      "overall": {
+        "C": 1.0
+      },
+      "sarcasm": {
+        "C": 0.01
+      }
+    },
+    "xlmr_large + clip_b32": {
+      "humour": {
+        "C": 0.01
+      },
+      "motivational": {
+        "C": 0.01
+      },
+      "offensive": {
+        "C": 0.01
+      },
+      "overall": {
+        "C": 0.1
+      },
+      "sarcasm": {
+        "C": 0.01
+      }
+    },
+    "xlmr_large + clip_l14": {
+      "humour": {
+        "C": 0.01
+      },
+      "motivational": {
+        "C": 0.01
+      },
+      "offensive": {
+        "C": 0.01
+      },
+      "overall": {
+        "C": 0.01
+      },
+      "sarcasm": {
+        "C": 0.01
+      }
+    }
+  },
+  "scores_cv_f1": {
+    "xlmr_base + clip_l14": 0.4797,
+    "me5_base + clip_b16": 0.476,
+    "xlmr_base + clip_b16": 0.4736,
+    "me5_base + clip_l14": 0.4722,
+    "xlmr_large + clip_l14": 0.4704,
+    "me5_base + clip_b32": 0.4662,
+    "xlmr_base + clip_b32": 0.4637,
+    "xlmr_large + clip_b16": 0.4598,
+    "xlmr_large + clip_b32": 0.4565
+  },
+  "note": "Selected on dev-only CV macro-F1 (mean of 5 tasks). Test split untouched."
+}

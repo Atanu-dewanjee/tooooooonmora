@@ -1,0 +1,6 @@
+﻿language_group,n,has_text_pct,mean_conf,mean_detections_kept,script_pct_bangla,script_pct_latin,script_pct_mixed,script_pct_none
+Bangla,700,99.7,0.601,9.047,85.3,3.3,11.1,0.3
+Banglish/Romanized,38,100.0,0.798,5.711,7.9,76.3,15.8,0.0
+Code-mixed (Bangla+English),255,99.6,0.659,6.702,33.7,7.5,58.4,0.4
+English,172,94.2,0.831,3.744,0.6,92.4,1.2,5.8
+Unspecified,113,8.0,0.698,0.115,0.0,7.1,0.9,92.0

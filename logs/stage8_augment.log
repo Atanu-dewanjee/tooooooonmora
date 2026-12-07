@@ -1,0 +1,32 @@
+
+===== Stage 8: augment =====
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4362.95it/s]
+[transformers] [1mXLMRobertaModel LOAD REPORT[0m from: FacebookAI/xlm-roberta-base
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (578 > 512). Running this sequence through the model will result in indexing errors
+             condition text_perturbation  severity  f1_original_model  f1_augmented_model  delta_f1
+1_orig_text+orig_image              none         0           0.474154            0.473429 -0.000725
+2_pert_text+orig_image   bangla_spelling         1           0.477996            0.472508 -0.005488
+2_pert_text+orig_image   bangla_spelling         2           0.470029            0.471532  0.001503
+2_pert_text+orig_image   bangla_spelling         3           0.455947            0.456292  0.000345
+2_pert_text+orig_image       code_mixing         1           0.469429            0.474066  0.004637
+2_pert_text+orig_image       code_mixing         2           0.464779            0.473973  0.009193
+2_pert_text+orig_image       code_mixing         3           0.464460            0.472363  0.007903
+2_pert_text+orig_image             emoji         1           0.465846            0.449364 -0.016482
+2_pert_text+orig_image             emoji         2           0.463010            0.452057 -0.010954
+2_pert_text+orig_image             emoji         3           0.466419            0.450737 -0.015682
+2_pert_text+orig_image   romanized_noise         1           0.461127            0.458938 -0.002188
+2_pert_text+orig_image   romanized_noise         2           0.444547            0.454865  0.010318
+2_pert_text+orig_image   romanized_noise         3           0.430584            0.458185  0.027600
+2_pert_text+orig_image   transliteration         1           0.462234            0.452939 -0.009294
+2_pert_text+orig_image   transliteration         2           0.431644            0.448918  0.017274
+2_pert_text+orig_image   transliteration         3           0.431105            0.464364  0.033258

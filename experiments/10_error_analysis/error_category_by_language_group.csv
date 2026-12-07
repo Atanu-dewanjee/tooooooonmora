@@ -1,0 +1,25 @@
+﻿task,language_group,contextual_cultural,cross_modal,linguistic,ocr_related,visual
+humour,Bangla,20,1,6,1,6
+humour,Banglish/Romanized,2,1,0,0,0
+humour,Code-mixed (Bangla+English),5,2,0,0,3
+humour,English,7,1,2,0,1
+humour,Unspecified,4,0,1,0,0
+motivational,Bangla,10,2,0,1,6
+motivational,Code-mixed (Bangla+English),4,0,0,0,1
+motivational,English,1,2,2,0,1
+motivational,Unspecified,0,0,0,0,1
+offensive,Bangla,12,2,9,1,13
+offensive,Banglish/Romanized,2,0,0,0,0
+offensive,Code-mixed (Bangla+English),8,2,1,0,5
+offensive,English,2,0,0,0,2
+offensive,Unspecified,0,0,0,0,1
+overall,Bangla,25,8,7,2,24
+overall,Banglish/Romanized,4,1,0,0,0
+overall,Code-mixed (Bangla+English),12,2,3,0,5
+overall,English,5,1,3,0,2
+overall,Unspecified,3,0,3,0,0
+sarcasm,Bangla,39,7,7,3,13
+sarcasm,Banglish/Romanized,1,1,0,0,1
+sarcasm,Code-mixed (Bangla+English),15,2,2,0,6
+sarcasm,English,4,2,4,0,4
+sarcasm,Unspecified,2,0,0,0,0

@@ -1,0 +1,63 @@
+# ToonSense default experiment configuration.
+# Paths are relative to the project root.
+
+paths:
+  annotations: "cmban_labels_full111 (1).xlsx"   # original file: read-only, never modified
+  images: "images"                                # original images: read-only
+  processed: "data/processed"
+  cache: "cache"                                  # model weights + embeddings (kept off C:, which is nearly full)
+  experiments: "experiments"
+
+seed: 42
+
+ocr:
+  engine: easyocr
+  readers: ["bn+en", "en"]      # one detector; every box recognised by both models (see toonsense/ocr.py)
+  max_side: 1600                # downscale very large images before OCR (speed); median image is ~720 px
+  # Post-processing (toonsense/text_prep.py). The raw cache keeps every detection; these only
+  # decide what enters the model-facing 'text' field. 'text_all' keeps everything.
+  # Per-recogniser confidence thresholds (bn+en model is systematically less confident).
+  # Final values chosen by scripts/tune_ocr_filter.py on the TRAIN split (2026-12-06): recall 98.7%, noise 8.9%.
+  min_confidence_bn: 0.10    # tuned on train split (scripts/tune_ocr_filter.py, ocr_filter_grid.csv)
+  min_confidence_en: 0.40    # tuned on train split (scripts/tune_ocr_filter.py, ocr_filter_grid.csv)
+  min_letters: 2                # drop detections with fewer letters (Latin or Bangla) - symbol noise from artwork
+
+splits:
+  test_size: 0.20
+  val_size: 0.10                # fraction of the full dataset
+  cv_folds: 5
+  cv_seeds: [42, 43, 44]
+
+selection:
+  # 'cv'      : rank by 5-fold x 3-seed CV macro-F1 on train+val (proposed; val alone has only
+  #             2 Very Pos / 2 Very Neg / 4 Hateful memes, so a single val split is very noisy)
+  # 'holdout' : rank by train->val macro-F1
+  protocol: cv
+  top_k: 3
+  probe_C_grid: [0.01, 0.1, 1.0]
+
+# Stage 6: fusion strategies (grids ordered simplest / most regularised first; ties -> first)
+fusion:
+  neural: {hidden: 256, lr: 0.001, weight_decay: 0.01, max_epochs: 200, patience: 20, batch_size: 64}
+  grids:
+    concat_lr:  [{C: 0.01}, {C: 0.1}, {C: 1.0}]
+    concat_mlp: [{dropout: 0.5}, {dropout: 0.2}]
+    gmu:        [{dropout: 0.5}, {dropout: 0.2}]
+    bilinear:   [{dropout: 0.5}, {dropout: 0.2}]
+    late:       [{C: 0.01}, {C: 0.1}, {C: 1.0}]
+
+# Stage 7: classifiers on the selected fused representation
+classifiers:
+  grids:
+    logreg:  [{C: 0.01}, {C: 0.1}, {C: 1.0}]
+    svm:     [{C: 1.0}, {C: 10.0}]
+    rf:      [{min_samples_leaf: 3}, {min_samples_leaf: 1}]
+    xgboost: [{max_depth: 3}, {max_depth: 6}]
+    mlp:     [{dropout: 0.5}, {dropout: 0.2}]
+
+tasks:
+  humour:       {column: "Humour",       classes: ["Not Funny", "Funny", "Very Funny"]}
+  sarcasm:      {column: "Sarcastic",    classes: ["Not Sarcastic", "Little Sarcastic", "Very Sarcastic"]}
+  offensive:    {column: "Offensive",    classes: ["Not Offensive", "Slight Offensive", "Hateful Offensive"]}
+  motivational: {column: "Motivational", classes: ["Not Motivational", "Motivational"]}
+  overall:      {column: "Overall",      classes: ["Very Negative", "Negative", "Neutral", "Positive", "Very Positive"]}

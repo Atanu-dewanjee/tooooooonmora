@@ -1,0 +1,7 @@
+[compare] clip_b32: X=(1278, 512)
+[compare] clip_b16: X=(1278, 512)
+[compare] clip_l14: X=(1278, 768)
+[compare] dinov2_base: X=(1278, 1536)
+[compare] resnet50: X=(1278, 2048)
+[compare] top-3 image encoders by cv_f1_mean: ['clip_l14', 'clip_b16', 'clip_b32']
+[compare] results in E:\Toon new\experiments\02_image_encoders

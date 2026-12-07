@@ -1,0 +1,19 @@
+[stage8] fitting final model on all dev rows (train+val)...
+
+===== Stage 8: test =====
+              model         task  accuracy       f1  f1_ci_low  f1_ci_high
+        final_model       humour  0.752941 0.606962   0.527361    0.683640
+        final_model      sarcasm  0.556863 0.461748   0.401127    0.519694
+        final_model    offensive  0.764706 0.517812   0.374343    0.620298
+        final_model motivational  0.878431 0.524511   0.463158    0.606594
+        final_model      overall  0.568627 0.259739   0.218525    0.302307
+ text_only_me5_base       humour  0.639216 0.493959   0.420215    0.564911
+ text_only_me5_base      sarcasm  0.541176 0.456979   0.391645    0.517999
+ text_only_me5_base    offensive  0.745098 0.371184   0.323660    0.420061
+ text_only_me5_base motivational  0.870588 0.580947   0.490029    0.662309
+ text_only_me5_base      overall  0.494118 0.207552   0.166973    0.251273
+image_only_clip_l14       humour  0.737255 0.581177   0.499429    0.661012
+image_only_clip_l14      sarcasm  0.552941 0.473528   0.411950    0.534820
+image_only_clip_l14    offensive  0.741176 0.487829   0.375749    0.583085
+image_only_clip_l14 motivational  0.866667 0.538830   0.465409    0.627546
+image_only_clip_l14      overall  0.572549 0.242408   0.201174    0.284365

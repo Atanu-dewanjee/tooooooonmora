@@ -1,0 +1,26 @@
+task,language_group,mean,count
+humour,Bangla,0.521161,71
+humour,Banglish/Romanized,0.47942126,4
+humour,Code-mixed (Bangla+English),0.51795393,25
+humour,English,0.47405848,17
+humour,Unspecified,0.43671647,11
+sarcasm,Bangla,0.5197109,71
+sarcasm,Banglish/Romanized,0.4681267,4
+sarcasm,Code-mixed (Bangla+English),0.5100312,25
+sarcasm,English,0.4632304,17
+sarcasm,Unspecified,0.45172024,11
+offensive,Bangla,0.48683307,71
+offensive,Banglish/Romanized,0.5159928,4
+offensive,Code-mixed (Bangla+English),0.4909407,25
+offensive,English,0.5231743,17
+offensive,Unspecified,0.5402323,11
+motivational,Bangla,0.4537452,71
+motivational,Banglish/Romanized,0.54250765,4
+motivational,Code-mixed (Bangla+English),0.47846878,25
+motivational,English,0.57416916,17
+motivational,Unspecified,0.60112804,11
+overall,Bangla,0.49916974,71
+overall,Banglish/Romanized,0.49683517,4
+overall,Code-mixed (Bangla+English),0.50178427,25
+overall,English,0.50246865,17
+overall,Unspecified,0.4988282,11

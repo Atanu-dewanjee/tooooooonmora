@@ -1,0 +1,11 @@
+[stage5] 9 pairs x 5 tasks x 3 C x 15 folds
+  [cv] me5_base + clip_l14: 45s
+  [cv] me5_base + clip_b16: 37s
+  [cv] me5_base + clip_b32: 34s
+  [cv] xlmr_base + clip_l14: 56s
+  [cv] xlmr_base + clip_b16: 45s
+  [cv] xlmr_base + clip_b32: 44s
+  [cv] xlmr_large + clip_l14: 63s
+  [cv] xlmr_large + clip_b16: 54s
+  [cv] xlmr_large + clip_b32: 53s
+[stage5] best pair: xlmr_base + clip_l14

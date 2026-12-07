@@ -1,0 +1,65 @@
+{
+  "stage": 6,
+  "grids": {
+    "concat_lr": [
+      {
+        "C": 0.01
+      },
+      {
+        "C": 0.1
+      },
+      {
+        "C": 1.0
+      }
+    ],
+    "concat_mlp": [
+      {
+        "dropout": 0.5
+      },
+      {
+        "dropout": 0.2
+      }
+    ],
+    "gmu": [
+      {
+        "dropout": 0.5
+      },
+      {
+        "dropout": 0.2
+      }
+    ],
+    "bilinear": [
+      {
+        "dropout": 0.5
+      },
+      {
+        "dropout": 0.2
+      }
+    ],
+    "late": [
+      {
+        "C": 0.01
+      },
+      {
+        "C": 0.1
+      },
+      {
+        "C": 1.0
+      }
+    ]
+  },
+  "neural": {
+    "hidden": 256,
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "max_epochs": 200,
+    "patience": 20,
+    "batch_size": 64
+  },
+  "cv_seeds": [
+    42,
+    43,
+    44
+  ],
+  "created": "2026-12-06 04:03:31"
+}

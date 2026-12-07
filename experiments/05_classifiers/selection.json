@@ -1,0 +1,142 @@
+{
+  "stage": 7,
+  "best_classifier": "logreg",
+  "final_model": {
+    "text_encoder": "xlmr_base",
+    "image_encoder": "clip_l14",
+    "fusion": "concat_lr",
+    "fusion_hyperparameters_per_task": {
+      "humour": {
+        "C": 0.01
+      },
+      "motivational": {
+        "C": 0.01
+      },
+      "offensive": {
+        "C": 0.01
+      },
+      "overall": {
+        "C": 0.01
+      },
+      "sarcasm": {
+        "C": 0.01
+      }
+    },
+    "classifier": "logreg",
+    "classifier_hyperparameters_per_task": {
+      "humour": {
+        "C": 0.01
+      },
+      "sarcasm": {
+        "C": 0.01
+      },
+      "offensive": {
+        "C": 0.01
+      },
+      "motivational": {
+        "C": 0.01
+      },
+      "overall": {
+        "C": 0.01
+      }
+    },
+    "selection_cv_f1": 0.4799,
+    "selection_cv_f1_std": 0.015,
+    "status": "selected on dev only - NOT yet evaluated on the test split (Stage 8)"
+  },
+  "selected_hyperparameters": {
+    "logreg": {
+      "humour": {
+        "C": 0.01
+      },
+      "motivational": {
+        "C": 0.01
+      },
+      "offensive": {
+        "C": 0.01
+      },
+      "overall": {
+        "C": 0.01
+      },
+      "sarcasm": {
+        "C": 0.01
+      }
+    },
+    "mlp": {
+      "humour": {
+        "dropout": 0.5
+      },
+      "motivational": {
+        "dropout": 0.5
+      },
+      "offensive": {
+        "dropout": 0.5
+      },
+      "overall": {
+        "dropout": 0.5
+      },
+      "sarcasm": {
+        "dropout": 0.5
+      }
+    },
+    "rf": {
+      "humour": {
+        "min_samples_leaf": 3
+      },
+      "motivational": {
+        "min_samples_leaf": 3
+      },
+      "offensive": {
+        "min_samples_leaf": 3
+      },
+      "overall": {
+        "min_samples_leaf": 3
+      },
+      "sarcasm": {
+        "min_samples_leaf": 3
+      }
+    },
+    "svm": {
+      "humour": {
+        "C": 10.0
+      },
+      "motivational": {
+        "C": 1.0
+      },
+      "offensive": {
+        "C": 10.0
+      },
+      "overall": {
+        "C": 1.0
+      },
+      "sarcasm": {
+        "C": 1.0
+      }
+    },
+    "xgboost": {
+      "humour": {
+        "max_depth": 6
+      },
+      "motivational": {
+        "max_depth": 3
+      },
+      "offensive": {
+        "max_depth": 3
+      },
+      "overall": {
+        "max_depth": 3
+      },
+      "sarcasm": {
+        "max_depth": 3
+      }
+    }
+  },
+  "scores_cv_f1": {
+    "logreg": 0.4799,
+    "mlp": 0.4399,
+    "xgboost": 0.4382,
+    "rf": 0.4078,
+    "svm": 0.3958
+  },
+  "note": "Selected on dev-only CV macro-F1 (mean of 5 tasks). Test split untouched."
+}

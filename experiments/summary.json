@@ -1,0 +1,98 @@
+{
+  "best_text_encoder": "me5_base",
+  "top3_text": [
+    "me5_base",
+    "xlmr_base",
+    "xlmr_large"
+  ],
+  "best_image_encoder": "clip_l14",
+  "top3_image": [
+    "clip_l14",
+    "clip_b16",
+    "clip_b32"
+  ],
+  "best_pair": "xlmr_base + clip_l14",
+  "best_fusion": "concat_lr",
+  "best_classifier": "logreg",
+  "final_model": {
+    "text_encoder": "xlmr_base",
+    "image_encoder": "clip_l14",
+    "fusion": "concat_lr",
+    "fusion_hyperparameters_per_task": {
+      "humour": {
+        "C": 0.01
+      },
+      "motivational": {
+        "C": 0.01
+      },
+      "offensive": {
+        "C": 0.01
+      },
+      "overall": {
+        "C": 0.01
+      },
+      "sarcasm": {
+        "C": 0.01
+      }
+    },
+    "classifier": "logreg",
+    "classifier_hyperparameters_per_task": {
+      "humour": {
+        "C": 0.01
+      },
+      "sarcasm": {
+        "C": 0.01
+      },
+      "offensive": {
+        "C": 0.01
+      },
+      "motivational": {
+        "C": 0.01
+      },
+      "overall": {
+        "C": 0.01
+      }
+    },
+    "selection_cv_f1": 0.4799,
+    "selection_cv_f1_std": 0.015,
+    "status": "selected on dev only - NOT yet evaluated on the test split (Stage 8)"
+  },
+  "test_macro_f1_mean": 0.4741544514174215,
+  "robustness_worst": [
+    {
+      "condition": "4_pert_text+pert_image",
+      "text_perturbation": "bangla_spelling",
+      "image_perturbation": "blur",
+      "severity": 3,
+      "abs_drop_f1": 0.2458148119488063
+    },
+    {
+      "condition": "4_pert_text+pert_image",
+      "text_perturbation": "code_mixing",
+      "image_perturbation": "blur",
+      "severity": 3,
+      "abs_drop_f1": 0.2283944196107665
+    },
+    {
+      "condition": "3_orig_text+pert_image",
+      "text_perturbation": "none",
+      "image_perturbation": "blur",
+      "severity": 3,
+      "abs_drop_f1": 0.2256961897942745
+    },
+    {
+      "condition": "4_pert_text+pert_image",
+      "text_perturbation": "romanized_noise",
+      "image_perturbation": "blur",
+      "severity": 3,
+      "abs_drop_f1": 0.2206322626796112
+    },
+    {
+      "condition": "4_pert_text+pert_image",
+      "text_perturbation": "transliteration",
+      "image_perturbation": "blur",
+      "severity": 3,
+      "abs_drop_f1": 0.2178399444269033
+    }
+  ]
+}

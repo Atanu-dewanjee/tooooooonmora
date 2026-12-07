@@ -1,0 +1,8 @@
+[compare] xlmr_base: X=(1278, 768)
+[compare] xlmr_large: X=(1278, 1024)
+[compare] mbert: X=(1278, 768)
+[compare] banglabert: X=(1278, 768)
+[compare] labse: X=(1278, 768)
+[compare] me5_base: X=(1278, 768)
+[compare] top-3 text encoders by cv_f1_mean: ['me5_base', 'xlmr_base', 'xlmr_large']
+[compare] results in E:\Toon new\experiments\01_text_encoders

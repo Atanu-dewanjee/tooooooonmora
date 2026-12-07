@@ -1,0 +1,113 @@
+[extract] modality=text encoders=['xlmr_base', 'xlmr_large', 'mbert', 'banglabert', 'labse', 'me5_base'] n=1278 batch=16 threads=8 cache=E:\Toon new\cache\embeddings
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2922.81it/s]
+[transformers] [1mXLMRobertaModel LOAD REPORT[0m from: FacebookAI/xlm-roberta-base
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+  [xlmr_base] 160/1278  93 ms/sample
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (578 > 512). Running this sequence through the model will result in indexing errors
+  [xlmr_base] 320/1278  91 ms/sample
+  [xlmr_base] 480/1278  90 ms/sample
+  [xlmr_base] 640/1278  83 ms/sample
+  [xlmr_base] 800/1278  77 ms/sample
+  [xlmr_base] 960/1278  72 ms/sample
+  [xlmr_base] 1120/1278  77 ms/sample
+  [xlmr_base] 1278/1278  81 ms/sample
+[extract] xlmr_base: X=(1278, 768) encode=103.67s (81.12 ms/sample) truncated=2.66% unk=0.0%
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:  60%|█████▉    | 234/391 [00:00<00:00, 2337.37it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 2770.51it/s]
+[transformers] [1mXLMRobertaModel LOAD REPORT[0m from: FacebookAI/xlm-roberta-large
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+  [xlmr_large] 160/1278  450 ms/sample
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (578 > 512). Running this sequence through the model will result in indexing errors
+  [xlmr_large] 320/1278  426 ms/sample
+  [xlmr_large] 480/1278  421 ms/sample
+  [xlmr_large] 640/1278  394 ms/sample
+  [xlmr_large] 800/1278  358 ms/sample
+  [xlmr_large] 960/1278  344 ms/sample
+  [xlmr_large] 1120/1278  363 ms/sample
+  [xlmr_large] 1278/1278  384 ms/sample
+[extract] xlmr_large: X=(1278, 1024) encode=490.41s (383.74 ms/sample) truncated=2.66% unk=0.0%
+[transformers] The tokenizer you are loading from 'google-bert/bert-base-multilingual-cased' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 3423.51it/s]
+[transformers] [1mBertModel LOAD REPORT[0m from: google-bert/bert-base-multilingual-cased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+  [mbert] 160/1278  110 ms/sample
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (681 > 512). Running this sequence through the model will result in indexing errors
+  [mbert] 320/1278  105 ms/sample
+  [mbert] 480/1278  102 ms/sample
+  [mbert] 640/1278  95 ms/sample
+  [mbert] 800/1278  89 ms/sample
+  [mbert] 960/1278  85 ms/sample
+  [mbert] 1120/1278  89 ms/sample
+  [mbert] 1278/1278  93 ms/sample
+[extract] mbert: X=(1278, 768) encode=118.77s (92.93 ms/sample) truncated=4.69% unk=0.0%
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 20228.61it/s]
+[transformers] [1mElectraModel LOAD REPORT[0m from: csebuetnlp/banglabert
+Key                                               | Status     |  | 
+--------------------------------------------------+------------+--+-
+discriminator_predictions.dense_prediction.bias   | UNEXPECTED |  | 
+discriminator_predictions.dense_prediction.weight | UNEXPECTED |  | 
+discriminator_predictions.dense.bias              | UNEXPECTED |  | 
+discriminator_predictions.dense.weight            | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+  [banglabert] 160/1278  78 ms/sample
+  [banglabert] 320/1278  80 ms/sample
+  [banglabert] 480/1278  78 ms/sample
+  [banglabert] 640/1278  71 ms/sample
+  [banglabert] 800/1278  67 ms/sample
+  [banglabert] 960/1278  64 ms/sample
+  [banglabert] 1120/1278  69 ms/sample
+  [banglabert] 1278/1278  72 ms/sample
+[extract] banglabert: X=(1278, 768) encode=91.69s (71.74 ms/sample) truncated=1.96% unk=0.0%
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 3811.11it/s]
+  [labse] 160/1278  86 ms/sample
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (563 > 512). Running this sequence through the model will result in indexing errors
+  [labse] 320/1278  84 ms/sample
+  [labse] 480/1278  80 ms/sample
+  [labse] 640/1278  73 ms/sample
+  [labse] 800/1278  67 ms/sample
+  [labse] 960/1278  63 ms/sample
+  [labse] 1120/1278  68 ms/sample
+  [labse] 1278/1278  72 ms/sample
+[extract] labse: X=(1278, 768) encode=91.9s (71.91 ms/sample) truncated=2.11% unk=0.0%
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 3842.67it/s]
+  [me5_base] 160/1278  96 ms/sample
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (581 > 512). Running this sequence through the model will result in indexing errors
+  [me5_base] 320/1278  92 ms/sample
+  [me5_base] 480/1278  87 ms/sample
+  [me5_base] 640/1278  80 ms/sample
+  [me5_base] 800/1278  75 ms/sample
+  [me5_base] 960/1278  71 ms/sample
+  [me5_base] 1120/1278  77 ms/sample
+  [me5_base] 1278/1278  80 ms/sample
+[extract] me5_base: X=(1278, 768) encode=102.47s (80.18 ms/sample) truncated=2.74% unk=0.0%
+[extract] done

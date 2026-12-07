@@ -1,0 +1,175 @@
+[extract] modality=image encoders=['clip_b32', 'clip_b16', 'clip_l14', 'dinov2_base', 'resnet50'] n=1278 batch=8 threads=8 cache=E:\Toon new\cache\embeddings
+Loading weights:   0%|          | 0/200 [00:00<?, ?it/s]Loading weights: 100%|██████████| 200/200 [00:00<00:00, 21687.20it/s]
+[transformers] [1mCLIPVisionModelWithProjection LOAD REPORT[0m from: openai/clip-vit-base-patch32
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+text_projection.weight                                       | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+  [clip_b32] 80/1278  78 ms/sample
+  [clip_b32] 160/1278  72 ms/sample
+  [clip_b32] 240/1278  69 ms/sample
+  [clip_b32] 320/1278  67 ms/sample
+  [clip_b32] 400/1278  66 ms/sample
+  [clip_b32] 480/1278  65 ms/sample
+  [clip_b32] 560/1278  64 ms/sample
+  [clip_b32] 640/1278  63 ms/sample
+  [clip_b32] 720/1278  64 ms/sample
+  [clip_b32] 800/1278  64 ms/sample
+  [clip_b32] 880/1278  65 ms/sample
+  [clip_b32] 960/1278  65 ms/sample
+  [clip_b32] 1040/1278  66 ms/sample
+  [clip_b32] 1120/1278  66 ms/sample
+  [clip_b32] 1200/1278  66 ms/sample
+  [clip_b32] 1278/1278  65 ms/sample
+[extract] clip_b32: X=(1278, 512) encode=83.63s (65.44 ms/sample)
+Loading weights:   0%|          | 0/200 [00:00<?, ?it/s]Loading weights: 100%|██████████| 200/200 [00:00<00:00, 18602.49it/s]
+[transformers] [1mCLIPVisionModelWithProjection LOAD REPORT[0m from: openai/clip-vit-base-patch16
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+text_projection.weight                                       | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+  [clip_b16] 80/1278  237 ms/sample
+  [clip_b16] 160/1278  227 ms/sample
+  [clip_b16] 240/1278  226 ms/sample
+  [clip_b16] 320/1278  226 ms/sample
+  [clip_b16] 400/1278  222 ms/sample
+  [clip_b16] 480/1278  220 ms/sample
+  [clip_b16] 560/1278  218 ms/sample
+  [clip_b16] 640/1278  217 ms/sample
+  [clip_b16] 720/1278  216 ms/sample
+  [clip_b16] 800/1278  220 ms/sample
+  [clip_b16] 880/1278  221 ms/sample
+  [clip_b16] 960/1278  220 ms/sample
+  [clip_b16] 1040/1278  220 ms/sample
+  [clip_b16] 1120/1278  220 ms/sample
+  [clip_b16] 1200/1278  219 ms/sample
+  [clip_b16] 1278/1278  218 ms/sample
+[extract] clip_b16: X=(1278, 512) encode=278.8s (218.16 ms/sample)
+Loading weights:   0%|          | 0/392 [00:00<?, ?it/s]Loading weights:  91%|█████████ | 357/392 [00:00<00:00, 3543.80it/s]Loading weights: 100%|██████████| 392/392 [00:00<00:00, 3634.39it/s]
+[transformers] [1mCLIPVisionModelWithProjection LOAD REPORT[0m from: openai/clip-vit-large-patch14
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+text_projection.weight                                       | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+  [clip_l14] 80/1278  1343 ms/sample
+  [clip_l14] 160/1278  1340 ms/sample
+  [clip_l14] 240/1278  1349 ms/sample
+  [clip_l14] 320/1278  1344 ms/sample
+  [clip_l14] 400/1278  1359 ms/sample
+  [clip_l14] 480/1278  1366 ms/sample
+  [clip_l14] 560/1278  1358 ms/sample
+  [clip_l14] 640/1278  1337 ms/sample
+  [clip_l14] 720/1278  1329 ms/sample
+  [clip_l14] 800/1278  1319 ms/sample
+  [clip_l14] 880/1278  1304 ms/sample
+  [clip_l14] 960/1278  1291 ms/sample
+  [clip_l14] 1040/1278  1288 ms/sample
+  [clip_l14] 1120/1278  1283 ms/sample
+  [clip_l14] 1200/1278  1278 ms/sample
+  [clip_l14] 1278/1278  1276 ms/sample
+[extract] clip_l14: X=(1278, 768) encode=1630.15s (1275.55 ms/sample)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 4276.77it/s]
+  [dinov2_base] 80/1278  294 ms/sample
+  [dinov2_base] 160/1278  285 ms/sample
+  [dinov2_base] 240/1278  282 ms/sample
+  [dinov2_base] 320/1278  280 ms/sample
+  [dinov2_base] 400/1278  271 ms/sample
+  [dinov2_base] 480/1278  266 ms/sample
+  [dinov2_base] 560/1278  264 ms/sample
+  [dinov2_base] 640/1278  262 ms/sample
+  [dinov2_base] 720/1278  261 ms/sample
+  [dinov2_base] 800/1278  260 ms/sample
+  [dinov2_base] 880/1278  259 ms/sample
+  [dinov2_base] 960/1278  258 ms/sample
+  [dinov2_base] 1040/1278  256 ms/sample
+  [dinov2_base] 1120/1278  257 ms/sample
+  [dinov2_base] 1200/1278  256 ms/sample
+  [dinov2_base] 1278/1278  256 ms/sample
+[extract] dinov2_base: X=(1278, 1536) encode=326.93s (255.81 ms/sample)
+  [resnet50] 80/1278  82 ms/sample
+  [resnet50] 160/1278  78 ms/sample
+  [resnet50] 240/1278  78 ms/sample
+  [resnet50] 320/1278  77 ms/sample
+  [resnet50] 400/1278  75 ms/sample
+  [resnet50] 480/1278  74 ms/sample
+  [resnet50] 560/1278  72 ms/sample
+  [resnet50] 640/1278  71 ms/sample
+  [resnet50] 720/1278  70 ms/sample
+  [resnet50] 800/1278  70 ms/sample
+  [resnet50] 880/1278  70 ms/sample
+  [resnet50] 960/1278  70 ms/sample
+  [resnet50] 1040/1278  69 ms/sample
+  [resnet50] 1120/1278  69 ms/sample
+  [resnet50] 1200/1278  69 ms/sample
+  [resnet50] 1278/1278  69 ms/sample
+[extract] resnet50: X=(1278, 2048) encode=87.65s (68.58 ms/sample)
+[extract] done

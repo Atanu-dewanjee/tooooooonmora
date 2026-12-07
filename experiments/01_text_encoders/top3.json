@@ -1,0 +1,21 @@
+{
+  "modality": "text",
+  "top_k": 3,
+  "selected": [
+    "me5_base",
+    "xlmr_base",
+    "xlmr_large"
+  ],
+  "criterion": "cv_f1_mean",
+  "protocol": "cv",
+  "scores": {
+    "me5_base": 0.4345,
+    "xlmr_base": 0.431,
+    "xlmr_large": 0.4254,
+    "banglabert": 0.4236,
+    "mbert": 0.4164,
+    "labse": 0.4109
+  },
+  "majority_baseline_cv_f1": 0.2876,
+  "note": "Selection uses dev data only (train+val CV / train->val). Test split untouched."
+}

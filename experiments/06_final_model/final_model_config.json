@@ -1,0 +1,43 @@
+{
+  "text_encoder": "xlmr_base",
+  "image_encoder": "clip_l14",
+  "fusion": "concat_lr",
+  "fusion_hyperparameters_per_task": {
+    "humour": {
+      "C": 0.01
+    },
+    "motivational": {
+      "C": 0.01
+    },
+    "offensive": {
+      "C": 0.01
+    },
+    "overall": {
+      "C": 0.01
+    },
+    "sarcasm": {
+      "C": 0.01
+    }
+  },
+  "classifier": "logreg",
+  "classifier_hyperparameters_per_task": {
+    "humour": {
+      "C": 0.01
+    },
+    "sarcasm": {
+      "C": 0.01
+    },
+    "offensive": {
+      "C": 0.01
+    },
+    "motivational": {
+      "C": 0.01
+    },
+    "overall": {
+      "C": 0.01
+    }
+  },
+  "selection_cv_f1": 0.4799,
+  "selection_cv_f1_std": 0.015,
+  "status": "selected on dev only - NOT yet evaluated on the test split (Stage 8)"
+}

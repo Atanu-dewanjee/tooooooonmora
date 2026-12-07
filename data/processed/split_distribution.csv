@@ -1,0 +1,70 @@
+﻿column,class,split,count,pct
+Humour,Funny,test,189,74.12
+Humour,Funny,train,663,74.08
+Humour,Funny,val,95,74.22
+Humour,Not Funny,test,46,18.04
+Humour,Not Funny,train,162,18.1
+Humour,Not Funny,val,23,17.97
+Humour,Very Funny,test,20,7.84
+Humour,Very Funny,train,70,7.82
+Humour,Very Funny,val,10,7.81
+Sarcastic,Little Sarcastic,test,111,43.53
+Sarcastic,Little Sarcastic,train,390,43.58
+Sarcastic,Little Sarcastic,val,55,42.97
+Sarcastic,Not Sarcastic,test,115,45.1
+Sarcastic,Not Sarcastic,train,403,45.03
+Sarcastic,Not Sarcastic,val,58,45.31
+Sarcastic,Very Sarcastic,test,29,11.37
+Sarcastic,Very Sarcastic,train,102,11.4
+Sarcastic,Very Sarcastic,val,15,11.72
+Offensive,Hateful Offensive,test,9,3.53
+Offensive,Hateful Offensive,train,30,3.35
+Offensive,Hateful Offensive,val,4,3.12
+Offensive,Not Offensive,test,211,82.75
+Offensive,Not Offensive,train,740,82.68
+Offensive,Not Offensive,val,106,82.81
+Offensive,Slight Offensive,test,35,13.73
+Offensive,Slight Offensive,train,125,13.97
+Offensive,Slight Offensive,val,18,14.06
+Motivational,Motivational,test,19,7.45
+Motivational,Motivational,train,69,7.71
+Motivational,Motivational,val,10,7.81
+Motivational,Not Motivational,test,236,92.55
+Motivational,Not Motivational,train,826,92.29
+Motivational,Not Motivational,val,118,92.19
+Overall,Negative,test,45,17.65
+Overall,Negative,train,156,17.43
+Overall,Negative,val,22,17.19
+Overall,Neutral,test,179,70.2
+Overall,Neutral,train,630,70.39
+Overall,Neutral,val,91,71.09
+Overall,Positive,test,23,9.02
+Overall,Positive,train,79,8.83
+Overall,Positive,val,11,8.59
+Overall,Very Negative,test,5,1.96
+Overall,Very Negative,train,18,2.01
+Overall,Very Negative,val,2,1.56
+Overall,Very Positive,test,3,1.18
+Overall,Very Positive,train,12,1.34
+Overall,Very Positive,val,2,1.56
+language_group,Bangla,test,140,54.9
+language_group,Bangla,train,489,54.64
+language_group,Bangla,val,71,55.47
+language_group,Banglish/Romanized,test,7,2.75
+language_group,Banglish/Romanized,train,27,3.02
+language_group,Banglish/Romanized,val,4,3.12
+language_group,Code-mixed (Bangla+English),test,51,20.0
+language_group,Code-mixed (Bangla+English),train,179,20.0
+language_group,Code-mixed (Bangla+English),val,25,19.53
+language_group,English,test,34,13.33
+language_group,English,train,121,13.52
+language_group,English,val,17,13.28
+language_group,Unspecified,test,23,9.02
+language_group,Unspecified,train,79,8.83
+language_group,Unspecified,val,11,8.59
+Type,cartoon,test,233,91.37
+Type,cartoon,train,818,91.4
+Type,cartoon,val,117,91.41
+Type,photo,test,22,8.63
+Type,photo,train,77,8.6
+Type,photo,val,11,8.59

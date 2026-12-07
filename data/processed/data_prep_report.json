@@ -1,0 +1,216 @@
+{
+  "config": {
+    "paths": {
+      "annotations": "E:\\Toon new\\cmban_labels_full111 (1).xlsx",
+      "images": "E:\\Toon new\\images",
+      "processed": "E:\\Toon new\\data\\processed",
+      "cache": "E:\\Toon new\\cache",
+      "experiments": "E:\\Toon new\\experiments"
+    },
+    "seed": 42,
+    "ocr": {
+      "engine": "easyocr",
+      "readers": [
+        "bn+en",
+        "en"
+      ],
+      "max_side": 1600,
+      "min_confidence_bn": 0.1,
+      "min_confidence_en": 0.4,
+      "min_letters": 2
+    },
+    "splits": {
+      "test_size": 0.2,
+      "val_size": 0.1,
+      "cv_folds": 5,
+      "cv_seeds": [
+        42,
+        43,
+        44
+      ]
+    },
+    "selection": {
+      "protocol": "cv",
+      "top_k": 3,
+      "probe_C_grid": [
+        0.01,
+        0.1,
+        1.0
+      ]
+    },
+    "fusion": {
+      "neural": {
+        "hidden": 256,
+        "lr": 0.001,
+        "weight_decay": 0.01,
+        "max_epochs": 200,
+        "patience": 20,
+        "batch_size": 64
+      },
+      "grids": {
+        "concat_lr": [
+          {
+            "C": 0.01
+          },
+          {
+            "C": 0.1
+          },
+          {
+            "C": 1.0
+          }
+        ],
+        "concat_mlp": [
+          {
+            "dropout": 0.5
+          },
+          {
+            "dropout": 0.2
+          }
+        ],
+        "gmu": [
+          {
+            "dropout": 0.5
+          },
+          {
+            "dropout": 0.2
+          }
+        ],
+        "bilinear": [
+          {
+            "dropout": 0.5
+          },
+          {
+            "dropout": 0.2
+          }
+        ],
+        "late": [
+          {
+            "C": 0.01
+          },
+          {
+            "C": 0.1
+          },
+          {
+            "C": 1.0
+          }
+        ]
+      }
+    },
+    "classifiers": {
+      "grids": {
+        "logreg": [
+          {
+            "C": 0.01
+          },
+          {
+            "C": 0.1
+          },
+          {
+            "C": 1.0
+          }
+        ],
+        "svm": [
+          {
+            "C": 1.0
+          },
+          {
+            "C": 10.0
+          }
+        ],
+        "rf": [
+          {
+            "min_samples_leaf": 3
+          },
+          {
+            "min_samples_leaf": 1
+          }
+        ],
+        "xgboost": [
+          {
+            "max_depth": 3
+          },
+          {
+            "max_depth": 6
+          }
+        ],
+        "mlp": [
+          {
+            "dropout": 0.5
+          },
+          {
+            "dropout": 0.2
+          }
+        ]
+      }
+    },
+    "tasks": {
+      "humour": {
+        "column": "Humour",
+        "classes": [
+          "Not Funny",
+          "Funny",
+          "Very Funny"
+        ]
+      },
+      "sarcasm": {
+        "column": "Sarcastic",
+        "classes": [
+          "Not Sarcastic",
+          "Little Sarcastic",
+          "Very Sarcastic"
+        ]
+      },
+      "offensive": {
+        "column": "Offensive",
+        "classes": [
+          "Not Offensive",
+          "Slight Offensive",
+          "Hateful Offensive"
+        ]
+      },
+      "motivational": {
+        "column": "Motivational",
+        "classes": [
+          "Not Motivational",
+          "Motivational"
+        ]
+      },
+      "overall": {
+        "column": "Overall",
+        "classes": [
+          "Very Negative",
+          "Negative",
+          "Neutral",
+          "Positive",
+          "Very Positive"
+        ]
+      }
+    }
+  },
+  "n_annotations": 1278,
+  "n_label_changes": {
+    "Languages": 2,
+    "Sarcastic": 6
+  },
+  "n_images_ok": 1278,
+  "n_images_bad": 0,
+  "n_ocr_missing": 0,
+  "split_sizes": {
+    "train": 895,
+    "test": 255,
+    "val": 128
+  },
+  "ocr": {
+    "n_ok": 1278,
+    "n_error": 0,
+    "n_with_text": 1161,
+    "n_empty_text": 117,
+    "mean_conf": 0.6532,
+    "script_counts": {
+      "bangla": 687,
+      "latin": 238,
+      "mixed": 236,
+      "none": 117
+    }
+  }
+}

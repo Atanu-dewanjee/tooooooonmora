@@ -1,0 +1,12 @@
+{
+ "words": [
+  [
+   "parallels",
+   -0.00010480558557901531
+  ]
+ ],
+ "method": "integrated_gradients",
+ "p_target": 0.9997996687889099,
+ "p_baseline": 0.9999785423278809,
+ "ig_delta": 7.406795339193195e-05
+}

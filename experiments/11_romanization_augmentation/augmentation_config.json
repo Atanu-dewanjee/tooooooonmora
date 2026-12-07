@@ -1,0 +1,7 @@
+{
+  "n_dev_rows": 1023,
+  "n_augmented_copies": 772,
+  "augmentation": "full Romanization of Bangla-script OCR text",
+  "hyperparameters": "unchanged from the final configuration (no re-tuning)",
+  "caveat": "augmentation and the 'transliteration' test perturbation share one scheme -> optimistic there"
+}

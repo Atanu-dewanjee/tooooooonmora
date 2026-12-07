@@ -1,0 +1,7 @@
+[stage7] representation = concat_lr on xlmr_base + clip_l14; classifiers = ['logreg', 'svm', 'rf', 'xgboost', 'mlp']
+  [classifiers] humour: 1296s
+  [classifiers] sarcasm: 1772s
+  [classifiers] offensive: 1511s
+  [classifiers] motivational: 534s
+  [classifiers] overall: 1971s
+[stage7] best classifier: logreg; final config -> E:\Toon new\experiments\06_final_model

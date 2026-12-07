@@ -1,0 +1,80 @@
+{
+  "stage": 7,
+  "grids": {
+    "logreg": [
+      {
+        "C": 0.01
+      },
+      {
+        "C": 0.1
+      },
+      {
+        "C": 1.0
+      }
+    ],
+    "svm": [
+      {
+        "C": 1.0
+      },
+      {
+        "C": 10.0
+      }
+    ],
+    "rf": [
+      {
+        "min_samples_leaf": 3
+      },
+      {
+        "min_samples_leaf": 1
+      }
+    ],
+    "xgboost": [
+      {
+        "max_depth": 3
+      },
+      {
+        "max_depth": 6
+      }
+    ],
+    "mlp": [
+      {
+        "dropout": 0.5
+      },
+      {
+        "dropout": 0.2
+      }
+    ]
+  },
+  "neural": {
+    "hidden": 256,
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "max_epochs": 200,
+    "patience": 20,
+    "batch_size": 64
+  },
+  "cv_seeds": [
+    42,
+    43,
+    44
+  ],
+  "fusion_kind": "concat_lr",
+  "fusion_hp_by_task": {
+    "humour": {
+      "C": 0.01
+    },
+    "motivational": {
+      "C": 0.01
+    },
+    "offensive": {
+      "C": 0.01
+    },
+    "overall": {
+      "C": 0.01
+    },
+    "sarcasm": {
+      "C": 0.01
+    }
+  },
+  "created": "2026-12-06 06:09:43"
+}

@@ -1,0 +1,49 @@
+﻿task,class,split,count,pct
+humour,Not Funny,train,162,18.1
+humour,Funny,train,663,74.08
+humour,Very Funny,train,70,7.82
+humour,Not Funny,val,23,17.97
+humour,Funny,val,95,74.22
+humour,Very Funny,val,10,7.81
+humour,Not Funny,test,46,18.04
+humour,Funny,test,189,74.12
+humour,Very Funny,test,20,7.84
+sarcasm,Not Sarcastic,train,403,45.03
+sarcasm,Little Sarcastic,train,390,43.58
+sarcasm,Very Sarcastic,train,102,11.4
+sarcasm,Not Sarcastic,val,58,45.31
+sarcasm,Little Sarcastic,val,55,42.97
+sarcasm,Very Sarcastic,val,15,11.72
+sarcasm,Not Sarcastic,test,115,45.1
+sarcasm,Little Sarcastic,test,111,43.53
+sarcasm,Very Sarcastic,test,29,11.37
+offensive,Not Offensive,train,740,82.68
+offensive,Slight Offensive,train,125,13.97
+offensive,Hateful Offensive,train,30,3.35
+offensive,Not Offensive,val,106,82.81
+offensive,Slight Offensive,val,18,14.06
+offensive,Hateful Offensive,val,4,3.12
+offensive,Not Offensive,test,211,82.75
+offensive,Slight Offensive,test,35,13.73
+offensive,Hateful Offensive,test,9,3.53
+motivational,Not Motivational,train,826,92.29
+motivational,Motivational,train,69,7.71
+motivational,Not Motivational,val,118,92.19
+motivational,Motivational,val,10,7.81
+motivational,Not Motivational,test,236,92.55
+motivational,Motivational,test,19,7.45
+overall,Very Negative,train,18,2.01
+overall,Negative,train,156,17.43
+overall,Neutral,train,630,70.39
+overall,Positive,train,79,8.83
+overall,Very Positive,train,12,1.34
+overall,Very Negative,val,2,1.56
+overall,Negative,val,22,17.19
+overall,Neutral,val,91,71.09
+overall,Positive,val,11,8.59
+overall,Very Positive,val,2,1.56
+overall,Very Negative,test,5,1.96
+overall,Negative,test,45,17.65
+overall,Neutral,test,179,70.2
+overall,Positive,test,23,9.02
+overall,Very Positive,test,3,1.18

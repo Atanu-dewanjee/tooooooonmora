@@ -1,0 +1,66 @@
+[extract] modality=text encoders=['xlmr_base', 'xlmr_large', 'mbert', 'banglabert', 'labse', 'me5_base'] n=16 batch=16 threads=4 cache=E:\Toon new\cache\embeddings_smoke
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 3185.96it/s]
+[transformers] [1mXLMRobertaModel LOAD REPORT[0m from: FacebookAI/xlm-roberta-base
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+  [xlmr_base] 16/16  184 ms/sample
+[extract] xlmr_base: X=(16, 768) encode=2.94s (183.56 ms/sample) truncated=0.0% unk=0.0%
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:  66%|██████▌   | 258/391 [00:00<00:00, 2577.53it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 2716.83it/s]
+[transformers] [1mXLMRobertaModel LOAD REPORT[0m from: FacebookAI/xlm-roberta-large
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+  [xlmr_large] 16/16  488 ms/sample
+[extract] xlmr_large: X=(16, 1024) encode=7.81s (488.22 ms/sample) truncated=0.0% unk=0.0%
+[transformers] The tokenizer you are loading from 'google-bert/bert-base-multilingual-cased' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2932.34it/s]
+[transformers] [1mBertModel LOAD REPORT[0m from: google-bert/bert-base-multilingual-cased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+  [mbert] 16/16  205 ms/sample
+[extract] mbert: X=(16, 768) encode=3.28s (205.13 ms/sample) truncated=0.0% unk=0.0%
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 15659.58it/s]
+[transformers] [1mElectraModel LOAD REPORT[0m from: csebuetnlp/banglabert
+Key                                               | Status     |  | 
+--------------------------------------------------+------------+--+-
+discriminator_predictions.dense.bias              | UNEXPECTED |  | 
+discriminator_predictions.dense_prediction.bias   | UNEXPECTED |  | 
+discriminator_predictions.dense.weight            | UNEXPECTED |  | 
+discriminator_predictions.dense_prediction.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+  [banglabert] 16/16  109 ms/sample
+[extract] banglabert: X=(16, 768) encode=1.75s (109.17 ms/sample) truncated=0.0% unk=0.0%
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2842.88it/s]
+  [labse] 16/16  189 ms/sample
+[extract] labse: X=(16, 768) encode=3.03s (189.41 ms/sample) truncated=0.0% unk=0.0%
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2927.46it/s]
+  [me5_base] 16/16  190 ms/sample
+[extract] me5_base: X=(16, 768) encode=3.04s (189.77 ms/sample) truncated=0.0% unk=0.0%
+[extract] done

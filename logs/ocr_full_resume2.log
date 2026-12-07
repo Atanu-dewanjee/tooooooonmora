@@ -1,0 +1,49 @@
+[ocr] 212 cached, 1066 to process (shard 0/1) -> ocr_raw.jsonl
+C:\Users\DELL\AppData\Roaming\Python\Python314\site-packages\torch\ao\nn\quantized\dynamic\modules\rnn.py:162: UserWarning: torch.quantize_per_tensor, torch.quantize_per_channel and other quantized tensor creation functions that produce tensors with dtype torch.quint8, torch.qint8, and torch.qint32 are deprecated and will be removed in a future PyTorch release. Please see https://github.com/pytorch/pytorch/issues/184982 for more information. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\quantized\Quantizer.cpp:116.)
+  w_ih = torch.quantize_per_tensor(
+C:\Users\DELL\AppData\Roaming\Python\Python314\site-packages\torch\utils\data\dataloader.py:759: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[ocr] 25/1066  10.48s/img  eta 181.8 min
+[ocr] 50/1066  9.08s/img  eta 153.8 min
+[ocr] 75/1066  10.12s/img  eta 167.1 min
+[ocr] 100/1066  20.76s/img  eta 334.2 min
+[ocr] 125/1066  23.42s/img  eta 367.3 min
+[ocr] 150/1066  20.34s/img  eta 310.5 min
+[ocr] 175/1066  18.22s/img  eta 270.5 min
+[ocr] 200/1066  16.78s/img  eta 242.1 min
+[ocr] 225/1066  15.68s/img  eta 219.8 min
+[ocr] 250/1066  14.70s/img  eta 200.0 min
+[ocr] 275/1066  14.05s/img  eta 185.3 min
+[ocr] 300/1066  13.31s/img  eta 169.9 min
+[ocr] 325/1066  12.86s/img  eta 158.8 min
+[ocr] 350/1066  12.31s/img  eta 147.0 min
+[ocr] 375/1066  11.90s/img  eta 137.0 min
+[ocr] 400/1066  11.46s/img  eta 127.2 min
+[ocr] 425/1066  11.09s/img  eta 118.5 min
+[ocr] 450/1066  10.97s/img  eta 112.7 min
+[ocr] 475/1066  10.79s/img  eta 106.3 min
+[ocr] 500/1066  10.82s/img  eta 102.1 min
+[ocr] 525/1066  10.56s/img  eta 95.2 min
+[ocr] 550/1066  10.55s/img  eta 90.7 min
+[ocr] 575/1066  10.37s/img  eta 84.9 min
+[ocr] 600/1066  10.30s/img  eta 80.0 min
+[ocr] 625/1066  10.30s/img  eta 75.7 min
+[ocr] 650/1066  10.27s/img  eta 71.2 min
+[ocr] 675/1066  10.20s/img  eta 66.5 min
+[ocr] 700/1066  10.10s/img  eta 61.6 min
+[ocr] 725/1066  10.05s/img  eta 57.1 min
+[ocr] 750/1066  9.97s/img  eta 52.5 min
+[ocr] 775/1066  9.93s/img  eta 48.2 min
+[ocr] 800/1066  10.03s/img  eta 44.5 min
+[ocr] 825/1066  10.01s/img  eta 40.2 min
+[ocr] 850/1066  10.04s/img  eta 36.2 min
+[ocr] 875/1066  10.08s/img  eta 32.1 min
+[ocr] 900/1066  10.13s/img  eta 28.0 min
+[ocr] 925/1066  10.06s/img  eta 23.6 min
+[ocr] 950/1066  9.99s/img  eta 19.3 min
+[ocr] 975/1066  9.94s/img  eta 15.1 min
+[ocr] 1000/1066  9.86s/img  eta 10.9 min
+[ocr] 1025/1066  9.83s/img  eta 6.7 min
+[ocr] 1050/1066  9.84s/img  eta 2.6 min
+[ocr] 1066/1066  9.82s/img  eta 0.0 min
+[ocr] cache: E:\Toon new\data\processed\ocr_raw.jsonl

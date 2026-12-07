@@ -1,0 +1,9 @@
+[ocr] 92 cached, 1186 to process (shard 0/1) -> ocr_raw.jsonl
+C:\Users\DELL\AppData\Roaming\Python\Python314\site-packages\torch\ao\nn\quantized\dynamic\modules\rnn.py:162: UserWarning: torch.quantize_per_tensor, torch.quantize_per_channel and other quantized tensor creation functions that produce tensors with dtype torch.quint8, torch.qint8, and torch.qint32 are deprecated and will be removed in a future PyTorch release. Please see https://github.com/pytorch/pytorch/issues/184982 for more information. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\quantized\Quantizer.cpp:116.)
+  w_ih = torch.quantize_per_tensor(
+C:\Users\DELL\AppData\Roaming\Python\Python314\site-packages\torch\utils\data\dataloader.py:759: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+[ocr] 25/1186  19.21s/img  eta 371.7 min
+[ocr] 50/1186  16.85s/img  eta 319.0 min
+[ocr] 75/1186  15.15s/img  eta 280.6 min
+[ocr] 100/1186  15.93s/img  eta 288.4 min

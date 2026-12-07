@@ -1,0 +1,7 @@
+[stage6] pair = xlmr_base + clip_l14; fusions = ['concat_lr', 'concat_mlp', 'gmu', 'bilinear', 'late']
+  [cv] concat_lr: 55s
+  [cv] concat_mlp: 192s
+  [cv] gmu: 329s
+  [cv] bilinear: 188s
+  [cv] late: 58s
+[stage6] best fusion: concat_lr

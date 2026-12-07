@@ -1,0 +1,218 @@
+{
+  "modality": "text",
+  "protocol": "cv",
+  "C_grid": [
+    0.01,
+    0.1,
+    1.0
+  ],
+  "cv_seeds": [
+    42,
+    43,
+    44
+  ],
+  "cv_folds": 5,
+  "seed": 42,
+  "encoders": {
+    "xlmr_base": {
+      "name": "xlmr_base",
+      "modality": "text",
+      "model_id": "FacebookAI/xlm-roberta-base",
+      "revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089",
+      "pooling": "mean",
+      "l2_normalised": false,
+      "prefix": "",
+      "normalizer": "none",
+      "max_length": 128,
+      "truncated_pct": 2.66,
+      "unk_token_pct": 0.0,
+      "n_params_m": 278.0,
+      "timing": {
+        "load_seconds": 13.08,
+        "encode_seconds": 103.67,
+        "total_seconds": 103.83,
+        "inference_ms_per_sample": 81.12,
+        "batch_size": 16,
+        "device": "cpu",
+        "torch_threads": 8,
+        "cpu": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel"
+      },
+      "input_fingerprint": "40bf1ebd47235797a4055947366087ec4a1968db",
+      "n": 1278,
+      "dim": 768,
+      "created": "2026-12-06 02:35:17",
+      "smoke": false,
+      "versions": {
+        "torch": "2.14.0+cpu",
+        "transformers": "5.15.1"
+      }
+    },
+    "xlmr_large": {
+      "name": "xlmr_large",
+      "modality": "text",
+      "model_id": "FacebookAI/xlm-roberta-large",
+      "revision": "c23d21b0620b635a76227c604d44e43a9f0ee389",
+      "pooling": "mean",
+      "l2_normalised": false,
+      "prefix": "",
+      "normalizer": "none",
+      "max_length": 128,
+      "truncated_pct": 2.66,
+      "unk_token_pct": 0.0,
+      "n_params_m": 559.9,
+      "timing": {
+        "load_seconds": 3.12,
+        "encode_seconds": 490.41,
+        "total_seconds": 490.65,
+        "inference_ms_per_sample": 383.74,
+        "batch_size": 16,
+        "device": "cpu",
+        "torch_threads": 8,
+        "cpu": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel"
+      },
+      "input_fingerprint": "40bf1ebd47235797a4055947366087ec4a1968db",
+      "n": 1278,
+      "dim": 1024,
+      "created": "2026-12-06 02:43:32",
+      "smoke": false,
+      "versions": {
+        "torch": "2.14.0+cpu",
+        "transformers": "5.15.1"
+      }
+    },
+    "mbert": {
+      "name": "mbert",
+      "modality": "text",
+      "model_id": "google-bert/bert-base-multilingual-cased",
+      "revision": "3f076fdb1ab68d5b2880cb87a0886f315b8146f8",
+      "pooling": "mean",
+      "l2_normalised": false,
+      "prefix": "",
+      "normalizer": "none",
+      "max_length": 128,
+      "truncated_pct": 4.69,
+      "unk_token_pct": 0.0,
+      "n_params_m": 177.9,
+      "timing": {
+        "load_seconds": 1.18,
+        "encode_seconds": 118.77,
+        "total_seconds": 118.94,
+        "inference_ms_per_sample": 92.93,
+        "batch_size": 16,
+        "device": "cpu",
+        "torch_threads": 8,
+        "cpu": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel"
+      },
+      "input_fingerprint": "40bf1ebd47235797a4055947366087ec4a1968db",
+      "n": 1278,
+      "dim": 768,
+      "created": "2026-12-06 02:45:34",
+      "smoke": false,
+      "versions": {
+        "torch": "2.14.0+cpu",
+        "transformers": "5.15.1"
+      }
+    },
+    "banglabert": {
+      "name": "banglabert",
+      "modality": "text",
+      "model_id": "csebuetnlp/banglabert",
+      "revision": "9ce791f330578f50da6bc52b54205166fb5d1c8c",
+      "pooling": "mean",
+      "l2_normalised": false,
+      "prefix": "",
+      "normalizer": "csebuetnlp/normalizer",
+      "max_length": 128,
+      "truncated_pct": 1.96,
+      "unk_token_pct": 0.0,
+      "n_params_m": 110.0,
+      "timing": {
+        "load_seconds": 0.4,
+        "encode_seconds": 91.69,
+        "total_seconds": 91.84,
+        "inference_ms_per_sample": 71.74,
+        "batch_size": 16,
+        "device": "cpu",
+        "torch_threads": 8,
+        "cpu": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel"
+      },
+      "input_fingerprint": "40bf1ebd47235797a4055947366087ec4a1968db",
+      "n": 1278,
+      "dim": 768,
+      "created": "2026-12-06 02:47:07",
+      "smoke": false,
+      "versions": {
+        "torch": "2.14.0+cpu",
+        "transformers": "5.15.1"
+      }
+    },
+    "labse": {
+      "name": "labse",
+      "modality": "text",
+      "model_id": "setu4993/LaBSE",
+      "revision": "5afa72968dfe068421082cbc30411073b15a6693",
+      "pooling": "pooler",
+      "l2_normalised": true,
+      "prefix": "",
+      "normalizer": "none",
+      "max_length": 128,
+      "truncated_pct": 2.11,
+      "unk_token_pct": 0.0,
+      "n_params_m": 470.9,
+      "timing": {
+        "load_seconds": 1.99,
+        "encode_seconds": 91.9,
+        "total_seconds": 92.08,
+        "inference_ms_per_sample": 71.91,
+        "batch_size": 16,
+        "device": "cpu",
+        "torch_threads": 8,
+        "cpu": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel"
+      },
+      "input_fingerprint": "40bf1ebd47235797a4055947366087ec4a1968db",
+      "n": 1278,
+      "dim": 768,
+      "created": "2026-12-06 02:48:42",
+      "smoke": false,
+      "versions": {
+        "torch": "2.14.0+cpu",
+        "transformers": "5.15.1"
+      }
+    },
+    "me5_base": {
+      "name": "me5_base",
+      "modality": "text",
+      "model_id": "intfloat/multilingual-e5-base",
+      "revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+      "pooling": "mean",
+      "l2_normalised": true,
+      "prefix": "query: ",
+      "normalizer": "none",
+      "max_length": 128,
+      "truncated_pct": 2.74,
+      "unk_token_pct": 0.0,
+      "n_params_m": 278.0,
+      "timing": {
+        "load_seconds": 3.34,
+        "encode_seconds": 102.47,
+        "total_seconds": 102.61,
+        "inference_ms_per_sample": 80.18,
+        "batch_size": 16,
+        "device": "cpu",
+        "torch_threads": 8,
+        "cpu": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel"
+      },
+      "input_fingerprint": "40bf1ebd47235797a4055947366087ec4a1968db",
+      "n": 1278,
+      "dim": 768,
+      "created": "2026-12-06 02:50:30",
+      "smoke": false,
+      "versions": {
+        "torch": "2.14.0+cpu",
+        "transformers": "5.15.1"
+      }
+    }
+  },
+  "probe": "StandardScaler -> LogisticRegression(multinomial, class_weight=balanced, max_iter=3000)",
+  "created": "2026-12-06 03:37:54"
+}
